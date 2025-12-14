@@ -9,7 +9,7 @@ export default function RegistrationPage() {
       <div className="authCard">
         <h2 className={styles.authTitle}>Sign Up</h2>
         <h5 className={styles.authSubTitle}>
-          Let&apos;s get started — create your Nexadocs account
+          Let&apos;s get started — create your IDS account
         </h5>
         <Suspense fallback={<RegistrationFormSkeleton />}>
           <RegistrationForm />

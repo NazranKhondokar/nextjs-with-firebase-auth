@@ -1,6 +1,6 @@
-# 📘 Nexadocs Frontend
+# 📘 IDS Frontend
 
-A modern frontend for the **Nexadocs** platform, built with **Next.js 15**, **Tailwind CSS 4**, and **TypeScript**. Configured with **ESLint** for code quality and formatting. This project is set up with scalability and best practices in mind, and can be easily extended with future dependencies.
+A modern frontend for the **IDS** platform, built with **Next.js 15**, **Tailwind CSS 4**, and **TypeScript**. Configured with **ESLint** for code quality and formatting. This project is set up with scalability and best practices in mind, and can be easily extended with future dependencies.
 
 ---
 
@@ -32,7 +32,7 @@ Make sure you have the following installed:
 
 ```bash
 git clone https://github.com/WebDev-ASL/NexaDoc_front.git
-cd nexadocs
+cd ids_front
 ```
 
 ### 2. 📥 Install Dependencies
@@ -69,8 +69,8 @@ npm run lint
 
 ```bash
 # Build Docker image
-docker build -t nexadocs-frontend .
+docker build -t ids-frontend .
 
 # Run Docker container
-docker run -p 3000:3000 nexadocs-frontend
+docker run -p 3000:3000 ids-frontend
 ```
