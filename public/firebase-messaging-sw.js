@@ -7,13 +7,13 @@ importScripts(
 
 // Firebase configuration
 firebase.initializeApp({
-  apiKey: "AIzaSyAvn-IONSrnFUkxy22fMKCiUs5DYW-5O-E",
-  authDomain: "nexadocs.firebaseapp.com",
-  projectId: "nexadocs",
-  storageBucket: "nexadocs.firebasestorage.app",
-  messagingSenderId: "243626152092",
-  appId: "1:243626152092:web:9ea0adbcf45efd384add59",
-  measurementId: "G-5JREZVF6K3",
+  apiKey: "dummy",
+  authDomain: "dummy.firebaseapp.com",
+  projectId: "dummy",
+  storageBucket: "dummy.firebasestorage.app",
+  messagingSenderId: "dummy",
+  appId: "dummy",
+  measurementId: "dummy",
 });
 
 // Retrieve an instance of Firebase Messaging
